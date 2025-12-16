@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #ffd6e8, #dbeafe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.music-player {
+    width: 280px;
+    background: #ffffff;
+    border-radius: 25px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.cover {
+    width: 180px;
+    height: 180px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.music-player h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #3b0764;
+}
+
+.music-player p {
+    margin: 6px 0 18px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 10px;
+}
+
+.progress {
+    width: 40%;
+    height: 100%;
+    background: #ec4899;
+    border-radius: 10px;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin: 6px 0 18px;
+    color: #4b5563;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+.controls button {
+    background: #f3e8ff;
+    border: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 16px;
+    cursor: pointer;
+    color: #7c3aed;
+}
+
+.play {
+    background: #7c3aed;
+    color: white;
+    width: 55px;
+    height: 55px;
+    font-size: 20px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-around;
+}
+
+.options button {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #db2777;
+}
